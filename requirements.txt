@@ -1,2 +1,3 @@
-aiogram>=3.10,<4
-playwright
+aiogram
+aiohttp
+openpyxl
